@@ -1,0 +1,12 @@
+{
+  "tasks": {
+    "dev": "deno run --watch main.ts"
+  },
+  "imports": {
+    "@imagemagick/magick-wasm": "npm:@imagemagick/magick-wasm@^0.0.37",
+    "@std/assert": "jsr:@std/assert@1",
+    "clay/": "https://deno.land/x/clay@v0.2.5/",
+    "oceanic.js": "npm:oceanic.js@^1.13.0"
+  },
+  "vendor": true
+}

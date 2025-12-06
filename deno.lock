@@ -1,0 +1,91 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@std/assert@1": "1.0.16",
+    "jsr:@std/internal@^1.0.12": "1.0.12",
+    "npm:@imagemagick/magick-wasm@^0.0.37": "0.0.37",
+    "npm:oceanic.js@^1.13.0": "1.13.0"
+  },
+  "jsr": {
+    "@std/assert@1.0.16": {
+      "integrity": "6a7272ed1eaa77defe76e5ff63ca705d9c495077e2d5fd0126d2b53fc5bd6532",
+      "dependencies": [
+        "jsr:@std/internal"
+      ]
+    },
+    "@std/internal@1.0.12": {
+      "integrity": "972a634fd5bc34b242024402972cd5143eac68d8dffaca5eaa4dba30ce17b027"
+    }
+  },
+  "npm": {
+    "@discordjs/voice@0.18.0": {
+      "integrity": "sha512-BvX6+VJE5/vhD9azV9vrZEt9hL1G+GlOdsQaVl5iv9n87fkXjf3cSwllhR3GdaUC8m6dqT8umXIWtn3yCu4afg==",
+      "dependencies": [
+        "@types/ws",
+        "discord-api-types",
+        "prism-media",
+        "tslib",
+        "ws"
+      ]
+    },
+    "@imagemagick/magick-wasm@0.0.37": {
+      "integrity": "sha512-tVs9hcWu9u7I3Jz/XvUYVvCEniuxAR+JjZEzI+yKtQmYAtNsLF1WjoH1HZGCKPumaB9jAHZlcf2RGT9+1l3nxQ=="
+    },
+    "@types/node@24.1.0": {
+      "integrity": "sha512-ut5FthK5moxFKH2T1CUOC6ctR67rQRvvHdFLCD2Ql6KXmMuCrjsSsRI9UsLCm9M18BMwClv4pn327UvB7eeO1w==",
+      "dependencies": [
+        "undici-types"
+      ]
+    },
+    "@types/ws@8.18.1": {
+      "integrity": "sha512-ThVF6DCVhA8kUGy+aazFQ4kXQ7E1Ty7A3ypFOe0IcJV8O/M511G99AW24irKrW56Wt44yG9+ij8FaqoBGkuBXg==",
+      "dependencies": [
+        "@types/node"
+      ]
+    },
+    "discord-api-types@0.37.120": {
+      "integrity": "sha512-7xpNK0EiWjjDFp2nAhHXezE4OUWm7s1zhc/UXXN6hnFFU8dfoPHgV0Hx0RPiCa3ILRpdeh152icc68DGCyXYIw=="
+    },
+    "oceanic.js@1.13.0": {
+      "integrity": "sha512-WXE8KhAZI9Fv/OsD+mEYMnRq363XfDHlPLiYe52SF+ND7+HyUxYuhBxDhPx2DqXUuC7fiB4ocxiMZGvlvHLVCQ==",
+      "dependencies": [
+        "tslib",
+        "ws"
+      ],
+      "optionalDependencies": [
+        "@discordjs/voice"
+      ]
+    },
+    "prism-media@1.3.5": {
+      "integrity": "sha512-IQdl0Q01m4LrkN1EGIE9lphov5Hy7WWlH6ulf5QdGePLlPas9p2mhgddTEHrlaXYjjFToM1/rWuwF37VF4taaA=="
+    },
+    "tslib@2.8.1": {
+      "integrity": "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w=="
+    },
+    "undici-types@7.8.0": {
+      "integrity": "sha512-9UJ2xGDvQ43tYyVMpuHlsgApydB8ZKfVYTsLDhXkFL/6gfkp+U8xTGdh8pMJv1SpZna0zxG1DwsKZsreLbXBxw=="
+    },
+    "ws@8.18.3": {
+      "integrity": "sha512-PEIGCY5tSlUt50cqyMXfCzX+oOPqN0vuGqWzbcJ2xvnkzkq46oOpz7dQaTDBdfICb4N14+GARUDw2XV2N4tvzg=="
+    }
+  },
+  "redirects": {
+    "https://deno.land/x/clay/mod.ts": "https://deno.land/x/clay@v0.2.5/mod.ts"
+  },
+  "remote": {
+    "https://deno.land/x/clay@v0.2.5/mod.ts": "42e8e373bf5e59ecce108fcb996c79cc808464d756649412baa9b40408b05591",
+    "https://deno.land/x/clay@v0.2.5/src/command.ts": "0388a626bcd145e85ad989b7628cf49d482186ad984f68ea767b234df540a0e6",
+    "https://deno.land/x/clay@v0.2.5/src/distance.ts": "0a022352484e162c83d47f12de5b79f8b7d0eb1aabcaef0d982165f1216c8a48",
+    "https://deno.land/x/clay@v0.2.5/src/error.ts": "ece1734903a5ece9d60bb27b26d8912e79a6d61fb9951b9c90d143216cbb65a0",
+    "https://deno.land/x/clay@v0.2.5/src/fmt.ts": "f3c2e2f77858d988849bf76c1c1a8e0752bca8b65834b42e8f238cb3a0465058",
+    "https://deno.land/x/clay@v0.2.5/src/group.ts": "cc3e5b97c1cb91947f39c9ab32d5b5f8fb7ead06916f458a85c2e8a587c5d1cc",
+    "https://deno.land/x/clay@v0.2.5/src/types.ts": "c740b8125ccc283d1023c7f97dbf2cf81d0b28044022f54a4a98beaf90c865b3"
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@std/assert@1",
+      "npm:@imagemagick/magick-wasm@^0.0.37",
+      "npm:oceanic.js@^1.13.0"
+    ]
+  }
+}
